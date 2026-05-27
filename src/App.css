@@ -1,31 +1,66 @@
 .App {
-  text-align: center;
+  width: 80%;
+  margin: auto;
+}
+
+body {
+  background-color: #282c34;
+  width: 80%;
+  margin: auto;
+  font-size: 3em;
+  color: #FFF;
+}
+
+form {
+  display: flex;
+  flex-flow: column;
+}
+
+input {
+  font-size: 0.7em;
+}
+
+#add-todo-button,
+#removeDoneTodos,
+.mark-all-complete {
+  width: fit-content;
+  font-size: 0.5em;
+  margin-top: 0.5em;
+}
+
+#removeDoneTodos {
+  color: #F00;
 }
 
 .App-logo {
-  height: 40vmin;
+  height: 12em;
   pointer-events: none;
+  margin-left: -6em;
+  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px #000;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+    animation: App-logo-spin infinite 30s linear;
   }
 }
 
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  flex-direction: row;
+  justify-content: left;
   font-size: calc(10px + 2vmin);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.page-title {
+  font-size: 5em;
+  margin-left: -1.35em;
+  margin-top: 0.4em;
+  z-index: 1;
+  white-space: nowrap;
+  text-shadow: -0.05em 0.05em 0.1em #222,
+  0.05em 0.05em 0.1em #222;
 }
 
 @keyframes App-logo-spin {
@@ -35,4 +70,37 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.todoContainer {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  margin-bottom: 0.2em;
+}
+
+.todo,
+.done {
+  list-style-type: none;
+}
+
+.deleteCheckbox {
+  margin-right: 1em;
+  font-size: 1em;
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.done {
+  text-decoration: line-through;
+}
+
+.mainButtons {
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+
+.hidden {
+  display: none;
 }
